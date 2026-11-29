@@ -5,7 +5,7 @@ I like building AI features that are honest about what they know: answers with s
 and a clear "not found" when the data doesn't support one.
 
 ## What I'm working on
-- **KnowledgeForge AI** (in development): hybrid RAG over industrial PDFs. FastAPI, PostgreSQL + Alembic,
+- **KnowledgeForge AI** (working prototype): hybrid RAG over PDFs. FastAPI, PostgreSQL + Alembic,
   JWT auth, BM25 + Qdrant vector search fused with Reciprocal Rank Fusion, a LangGraph pipeline, Redis, React.
 
 ## Projects

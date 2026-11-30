@@ -1,8 +1,12 @@
 # Hi, I'm Halitha 👋
 
-Third-year B.Tech Computer Science student at Amrita Vishwa Vidyapeetham, Chennai (CGPA 8.56).
-I like building AI features that are honest about what they know: answers with sources,
-and a clear "not found" when the data doesn't support one.
+Third-year B.Tech Computer Science student at Amrita Vishwa Vidyapeetham, Chennai | CGPA: 8.56
+
+I enjoy building practical software solutions, exploring AI/ML, and turning ideas into working products. I'm particularly interested in building reliable AI systems that are grounded in data, provide source-backed answers, and know when to say "not found" rather than hallucinate.
+
+Currently strengthening my skills in Data Structures & Algorithms, backend development, databases, and AI engineering while exploring opportunities for 2027 Software Engineering Internships.
+
+Always curious to learn, build, experiment, and solve real-world problems.
 
 ## What I'm working on
 
